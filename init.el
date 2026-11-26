@@ -112,6 +112,7 @@
        ;;tty               ; improve the terminal Emacs experience
 
        :lang
+       (aura +lsp)       ; AI-native Lisp
        ;;agda              ; types of types of types of types...
        ;;beancount         ; mind the GAAP
        (cc +lsp)         ; C > C++ == 1

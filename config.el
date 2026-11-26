@@ -165,3 +165,10 @@
 
 (add-hook 'c-mode-hook
           (lambda () (setq-local comment-start "// " comment-end "")))
+
+;; Aura: ~/.config/doom/modules/lang/aura -> this tree's Doom module.
+;; ~/.local/bin/aura is the source-tree build (aura dev). Its --fmt keeps
+;; comments, but the version string is not a release, so the formatter gate
+;; stays closed unless this is set. See docs/editor.md.
+(setq aura-lang-executable (expand-file-name "~/.local/bin/aura")
+      +aura-trust-nightly-formatter t)
