@@ -75,18 +75,16 @@
 ;; You can also try 'gd' (or 'C-c c d') to jump to their definition and see how
 ;; they are implemented.
 
-(use-package! gptel
-  :config
-  (setq! gptel-api-key "your api key"))
-;; OPTIONAL configuration
-(setq gptel-model 'deepseek-flash
-      gptel-backend
-      (gptel-make-openai "DeepSeek"     ;Any name you want
-        :host "api.deepseek.com"
-        :endpoint "/chat/completions"
-        :stream t
-        :key "your api key"             ;can be a function that returns the key
-        :models '("deepseek-flash" "deepseek-v4-pro")))
+(after! gptel
+  (setq gptel-default-mode 'markdown-mode
+        gptel-model 'deepseek-flash
+        gptel-backend
+        (gptel-make-openai "DeepSeek"
+          :host "api.deepseek.com"
+          :endpoint "/chat/completions"
+          :stream t
+          :key "your api key"
+          :models '("deepseek-flash" "deepseek-v4-pro"))))
 
 (defun replace-latex-delimiters (arg1 arg2)
   "Replace LaTeX delimiters \(, \), \[, and \] with $, $$, respectively."
