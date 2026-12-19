@@ -8,8 +8,8 @@ FROM ubuntu:26.10
 # OpenClaw, Flang, MLIR, LLDB, and the rest of the upstream LLVM tarball.
 # The default shell is bash, which Ubuntu already ships.
 
-ARG CMAKE_VERSION=4.5.1
-ARG LLVM_VERSION=23.1.7
+ARG CMAKE_VERSION=4.5.2
+ARG LLVM_VERSION=23.1.8
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=en_US.UTF-8 \
     TZ=Asia/Shanghai \
